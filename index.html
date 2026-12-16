@@ -1,11 +1,405 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Espanta | فروشگاه محصولات چرمی</title>
+
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <h1>hello</h1>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">ESPANTA</a>
+
+            <nav class="navigation">
+                <a href="index.html" class="active">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="#about">درباره ما</a>
+                <a href="#contact">تماس با ما</a>
+            </nav>
+
+            <a href="cart.html" class="cart-link">
+                <span>سبد خرید</span>
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero container">
+
+            <div class="hero-text">
+                <span class="eyebrow">LEATHER GOODS COLLECTION</span>
+
+                <h1>سادگی، با اصالت چرم.</h1>
+
+                <p>
+                    اکسسوری‌هایی برای هر روز؛
+                    با طراحی ساده و جزئیاتی که شخصیت دارند.
+                </p>
+
+                <a href="products.html" class="btn">
+                    مشاهده محصولات
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://albazo.ru/image/catalog/3eb16065-7af0-4e51-8898-a5b996335a77.png"
+                    alt="مجموعه محصولات چرمی اسپانتا"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- Categories Section -->
+        <section class="categories container">
+
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE ESPANTA</span>
+                <h2>دسته‌بندی محصولات</h2>
+                <p>محصول مورد علاقه‌ات رو پیدا کن.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <a href="products.html" class="category-card">
+                    <img
+                        src="https://www.ibags.co.za/cdn/shop/files/handbags.png?v=1781488419&width=900"
+                        alt="انواع کیف چرمی"
+                    >
+                    <h3>انواع کیف</h3>
+                </a>
+
+                <a href="products.html" class="category-card">
+                    <img
+                        src="https://cdn.shopify.com/s/files/1/0967/0760/8916/files/hf_20260203_141519_63fb5294-a4cc-4881-b42b-58b5abef03ea.jpg?v=1770128392"
+                        alt="کمربند چرمی"
+                    >
+                    <h3>کمربند</h3>
+                </a>
+
+                <a href="products.html" class="category-card">
+                    <img
+                        src="https://www.hobobags.com/cdn/shop/files/MAY_CORE_SLGS_NTRL_019_1.jpg?v=1753370885&width=800"
+                        alt="جاکارتی و کیف پول چرمی"
+                    >
+                    <h3>جاکارتی و اکسسوری</h3>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Special Offers Section -->
+        <section class="products-section offers-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">SPECIAL OFFERS</span>
+                    <h2>پیشنهادهای ویژه</h2>
+                    <p>انتخاب‌هایی جذاب با قیمت مناسب‌تر.</p>
+                </div>
+
+                <div class="product-grid">
+
+                    <article class="product-card"
+                        data-id="101" data-category="wallet">
+
+                        <div class="product-image">
+                            <span class="discount-badge">۲۰٪ تخفیف</span>
+                            <img
+                                src="https://www.hobobags.com/cdn/shop/files/MAY_CORE_SLGS_NTRL_019_1.jpg?v=1753370885&width=800"
+                                alt="کیف پول چرمی قهوه‌ای"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <h3>کیف پول کلاسیک</h3>
+                            <p class="product-category">کیف پول</p>
+                            <div class="price">
+                                <span class="old-price">۱٬۵۰۰٬۰۰۰</span>
+                                <span>۱٬۲۰۰٬۰۰۰ تومان</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="product-card"
+                        data-id="102" data-category="belt">
+
+                        <div class="product-image">
+                            <span class="discount-badge">۱۵٪ تخفیف</span>
+                            <img
+                                src="https://cdn.shopify.com/s/files/1/0967/0760/8916/files/hf_20260203_141519_63fb5294-a4cc-4881-b42b-58b5abef03ea.jpg?v=1770128392"
+                                alt="کمربند چرمی قهوه‌ای"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <h3>کمربند روزمره</h3>
+                            <p class="product-category">کمربند</p>
+                            <div class="price">
+                                <span class="old-price">۱٬۱۰۰٬۰۰۰</span>
+                                <span>۹۳۵٬۰۰۰ تومان</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="product-card"
+                        data-id="103" data-category="bag">
+
+                        <div class="product-image">
+                            <span class="discount-badge">۱۰٪ تخفیف</span>
+                            <img
+                                src="https://www.ibags.co.za/cdn/shop/files/handbags.png?v=1781488419&width=900"
+                                alt="کیف دستی چرمی"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <h3>کیف دستی ساده</h3>
+                            <p class="product-category">کیف</p>
+                            <div class="price">
+                                <span class="old-price">۳٬۰۰۰٬۰۰۰</span>
+                                <span>۲٬۷۰۰٬۰۰۰ تومان</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="product-card"
+                        data-id="104" data-category="accessory">
+
+                        <div class="product-image">
+                            <span class="discount-badge">۲۰٪ تخفیف</span>
+                            <img
+                                src="https://www.nitmoi.nl/cdn/shop/files/Nitmoi_Isa_SlingBag_Cognac_3.jpg?v=1758897419"
+                                alt="اکسسوری چرمی سبز و قهوه‌ای"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <h3>جاکارتی مینیمال</h3>
+                            <p class="product-category">جاکارتی</p>
+                            <div class="price">
+                                <span class="old-price">۷۵۰٬۰۰۰</span>
+                                <span>۶۰۰٬۰۰۰ تومان</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Featured Products Section -->
+        <section class="products-section container">
+
+            <div class="section-heading">
+                <span class="eyebrow">OUR SELECTION</span>
+                <h2>محصولات منتخب</h2>
+                <p>محبوب‌ترین انتخاب‌های Espanta.</p>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card"
+                    data-id="201" data-category="bag">
+
+                    <div class="product-image">
+                        <img
+                            src="https://www.valamaiexporters.com/assets/images/leather.png"
+                            alt="کیف چرمی قهوه‌ای"
+                        >
+                    </div>
+
+                    <div class="product-info">
+                        <h3>کیف دوشی کلاسیک</h3>
+                        <p class="product-category">کیف</p>
+                        <div class="price">
+                            <span>۲٬۸۰۰٬۰۰۰ تومان</span>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <article class="product-card"
+                    data-id="202" data-category="belt">
+
+                    <div class="product-image">
+                        <img
+                            src="https://cdn.shopify.com/s/files/1/0967/0760/8916/files/hf_20260203_141519_63fb5294-a4cc-4881-b42b-58b5abef03ea.jpg?v=1770128392"
+                            alt="کمربند چرمی تیره"
+                        >
+                    </div>
+
+                    <div class="product-info">
+                        <h3>کمربند کلاسیک</h3>
+                        <p class="product-category">کمربند</p>
+                        <div class="price">
+                            <span>۱٬۱۰۰٬۰۰۰ تومان</span>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <article class="product-card"
+                    data-id="203" data-category="wallet">
+
+                    <div class="product-image">
+                        <img
+                            src="https://www.hobobags.com/cdn/shop/files/MAY_CORE_SLGS_NTRL_019_1.jpg?v=1753370885&width=800"
+                            alt="کیف پول چرمی"
+                        >
+                    </div>
+
+                    <div class="product-info">
+                        <h3>کیف پول جیبی</h3>
+                        <p class="product-category">کیف پول</p>
+                        <div class="price">
+                            <span>۱٬۳۵۰٬۰۰۰ تومان</span>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <article class="product-card"
+                    data-id="204" data-category="accessory">
+
+                    <div class="product-image">
+                        <img
+                            src="https://assets.poly9.ai/marketing/v2/industries/leather-goods/feature-3.jpg"
+                            alt="مجموعه اکسسوری چرمی"
+                        >
+                    </div>
+
+                    <div class="product-info">
+                        <h3>دستبند چرمی</h3>
+                        <p class="product-category">اکسسوری</p>
+                        <div class="price">
+                            <span>۵۵۰٬۰۰۰ تومان</span>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="center-button">
+                <a href="products.html" class="outline-btn">
+                    مشاهده همه محصولات
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- Advantages Section -->
+        <section class="advantages" id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">WHY ESPANTA?</span>
+                    <h2>چرا اسپانتا؟</h2>
+                </div>
+
+                <div class="advantage-grid">
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon">✦</div>
+                        <h3>طراحی ماندگار</h3>
+                        <p>
+                            طراحی ساده و کاربردی برای استفاده در زندگی روزمره.
+                        </p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon">◇</div>
+                        <h3>انتخاب باکیفیت</h3>
+                        <p>
+                            توجه به جزئیات و کیفیت در انتخاب محصولات چرمی.
+                        </p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon">♡</div>
+                        <h3>همراهی با مشتری</h3>
+                        <p>
+                            پاسخ‌گویی و پشتیبانی در تمام مراحل خرید.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <h2>ESPANTA</h2>
+                <p>جزئیات کوچک، تفاوت‌های ماندگار.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>دسترسی سریع</h3>
+                <a href="index.html">صفحه اصلی</a>
+                <a href="products.html">محصولات</a>
+                <a href="#about">درباره ما</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>ارتباط با ما</h3>
+                <p>ایمیل: info@espanta.com</p>
+                <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>تمامی حقوق برای فروشگاه Espanta محفوظ است.</p>
+        </div>
+
+    </footer>
+
 </body>
 </html>
