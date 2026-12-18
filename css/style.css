@@ -1,0 +1,546 @@
+
+/* =========================
+   1. General Settings
+========================= */
+
+:root {
+    --dark-brown: #38251E;
+    --leather-brown: #70452F;
+    --caramel: #C49A6C;
+    --cream: #E9DFCE;
+    --background: #FAF8F3;
+    --crocodile-green: #526044;
+    --white: #FFFFFF;
+    --text-color: #38251E;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Vazirmatn", sans-serif;
+    background-color: var(--background);
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   2. Header
+========================= */
+
+.header {
+    background-color: var(--background);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #E8E1D8;
+}
+
+.header-content {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: Arial, sans-serif;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: var(--dark-brown);
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navigation a {
+    font-size: 14px;
+    color: var(--leather-brown);
+    transition: color 0.3s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--crocodile-green);
+}
+
+.cart-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--dark-brown);
+}
+
+#cart-count {
+    background-color: var(--crocodile-green);
+    color: var(--white);
+    border-radius: 50%;
+    width: 23px;
+    height: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+}
+
+
+/* =========================
+   3. Hero Section
+========================= */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+
+.hero-text {
+    padding: 20px;
+}
+
+.eyebrow {
+    color: var(--crocodile-green);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: var(--dark-brown);
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.hero p {
+    color: var(--leather-brown);
+    font-size: 15px;
+    margin-bottom: 30px;
+    max-width: 420px;
+}
+
+.hero-image img {
+    height: 420px;
+    border-radius: 5px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--crocodile-green);
+    color: var(--white);
+    padding: 12px 28px;
+    border-radius: 3px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--dark-brown);
+}
+
+
+/* =========================
+   4. Section Headings
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+    color: var(--dark-brown);
+    margin: 8px 0;
+}
+
+.section-heading p {
+    font-size: 14px;
+    color: var(--leather-brown);
+}
+
+
+/* =========================
+   5. Categories
+========================= */
+
+.categories {
+    padding-top: 35px;
+    padding-bottom: 85px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--cream);
+}
+
+.category-card img {
+    height: 260px;
+    transition: transform 0.4s;
+}
+
+.category-card:hover img {
+    transform: scale(1.05);
+}
+
+.category-card h3 {
+    padding: 15px;
+    text-align: center;
+    color: var(--dark-brown);
+    font-size: 17px;
+}
+
+
+/* =========================
+   6. Products
+========================= */
+
+.products-section {
+    padding-top: 70px;
+    padding-bottom: 80px;
+}
+
+.offers-section {
+    background-color: #F0EADF;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background-color: var(--background);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--cream);
+}
+
+.product-image img {
+    height: 240px;
+    transition: transform 0.4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.04);
+}
+
+.discount-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    background-color: var(--crocodile-green);
+    color: var(--white);
+    padding: 5px 10px;
+    font-size: 11px;
+    border-radius: 3px;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+    color: var(--dark-brown);
+}
+
+.product-category {
+    font-size: 12px;
+    color: #8A786A;
+    margin-bottom: 10px;
+}
+
+.price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    color: var(--leather-brown);
+    font-weight: 600;
+}
+
+.old-price {
+    color: #9B9187;
+    text-decoration: line-through;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+
+/* =========================
+   7. View All Button
+========================= */
+
+.center-button {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.outline-btn {
+    display: inline-block;
+    border: 1px solid var(--crocodile-green);
+    color: var(--crocodile-green);
+    padding: 10px 28px;
+    font-size: 13px;
+    transition: all 0.3s;
+}
+
+.outline-btn:hover {
+    background-color: var(--crocodile-green);
+    color: var(--white);
+}
+
+
+/* =========================
+   8. Advantages
+========================= */
+
+.advantages {
+    background-color: var(--cream);
+    padding: 75px 0;
+}
+
+.advantage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.advantage-card {
+    text-align: center;
+    padding: 25px;
+    background-color: var(--background);
+    border-radius: 4px;
+}
+
+.advantage-icon {
+    font-size: 30px;
+    color: var(--crocodile-green);
+    margin-bottom: 10px;
+}
+
+.advantage-card h3 {
+    font-size: 16px;
+    color: var(--dark-brown);
+    margin-bottom: 10px;
+}
+
+.advantage-card p {
+    font-size: 13px;
+    color: var(--leather-brown);
+}
+
+
+/* =========================
+   9. Footer
+========================= */
+
+.footer {
+    background-color: var(--dark-brown);
+    color: var(--cream);
+    padding-top: 55px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.footer h2 {
+    font-family: Arial, sans-serif;
+    letter-spacing: 3px;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.footer h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: var(--caramel);
+}
+
+.footer p,
+.footer a {
+    font-size: 13px;
+    color: var(--cream);
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer a:hover {
+    color: var(--caramel);
+}
+
+.footer-bottom {
+    border-top: 1px solid #5C463C;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* =========================
+   10. Responsive Design
+========================= */
+
+@media (max-width: 900px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .header-content {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 15px 0;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 30px;
+        gap: 25px;
+    }
+
+    .hero-text {
+        padding: 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero p {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card img {
+        height: 240px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product-image img {
+        height: 170px;
+    }
+
+    .product-info {
+        padding: 10px;
+    }
+
+    .product-info h3 {
+        font-size: 13px;
+    }
+
+    .price {
+        font-size: 11px;
+    }
+
+    .advantage-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+}
