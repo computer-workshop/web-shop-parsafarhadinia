@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>محصولات | Espanta</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">Espanta</a>
+
+            <nav class="navigation">
+                <a href="index.html">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="index.html#about">درباره ما</a>
+                <a href="index.html#contact">تماس با ما</a>
+            </nav>
+
+            <a href="cart.html" class="cart-link">
+                سبد خرید
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- Main -->
+    <main class="container products-page">
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <a href="index.html">خانه</a>
+            <span>/</span>
+            <span>محصولات</span>
+        </div>
+
+
+        <!-- Page Introduction -->
+        <section class="page-intro">
+            <span class="section-label">ESPANTA COLLECTION</span>
+
+            <h1>محصولات اسپنتا</h1>
+
+            <p>
+                انتخابی از محصولات چرمی با طراحی ساده،
+                کیفیت ماندگار و جزئیاتی از جنس هنر
+            </p>
+        </section>
+
+
+        <!-- Search and Categories -->
+        <section class="catalog-toolbar">
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="جست‌وجوی محصولات..."
+                    aria-label="جست‌وجوی محصولات"
+                >
+            </div>
+
+
+            <!-- <div class="category-filters">
+
+                <button type="button" class="filter-btn active" data-category="all">
+                    همه محصولات
+                </button>
+
+                <button type="button" class="filter-btn" data-category="bag">
+                    کیف
+                </button>
+
+                <button type="button" class="filter-btn" data-category="belt">
+                    کمربند
+                </button>
+
+                <button type="button" class="filter-btn" data-category="wallet">
+                    جاکارتی و کیف پول
+                </button>
+
+                <button type="button" class="filter-btn" data-category="accessory">
+                    اکسسوری
+                </button>
+
+            </div> -->
+
+        </section>
+
+
+        <!-- Products -->
+        <section class="catalog-section">
+
+            <div class="catalog-heading">
+                <h2>تمام محصولات</h2>
+                <span>۸ محصول</span>
+            </div>
+
+
+            <div class="product-grid catalog-grid">
+
+                <!-- Product 1 -->
+                <article class="product-card"
+                    data-id="101"
+                    data-category="bag">
+
+                    <a href="product.html" class="product-image">
+                        <img
+                            src="https://www.nitmoi.nl/cdn/shop/files/Nitmoi_Isa_SlingBag_Cognac_3.jpg?v=1758897419"
+                            alt="کیف دوشی چرمی قهوه‌ای"
+                        >
+
+                        <span class="discount-badge">تخفیف</span>
+                    </a>
+
+                    <div class="product-info">
+                        <span class="product-category">کیف</span>
+
+                        <h3>کیف دوشی چرم</h3>
+
+                        <div class="price">
+                            <span>۲,۴۵۰,۰۰۰ تومان</span>
+                            <del class="old-price">۲,۹۰۰,۰۰۰</del>
+                        </div>
+
+                        <a href="product.html" class="btn outline-btn">
+                            مشاهده محصول
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- Product 2 -->
+                <article class="product-card"
+                    data-id="102"
+                    data-category="bag">
+
+                    <a href="product.html" class="product-image">
+                        <img
+                            src="https://www.ibags.co.za/cdn/shop/files/handbags.png?v=1781488419&width=900"
+                            alt="کیف دستی چرمی"
+                        >
+                    </a>
+
+                    <div class="product-info">
+                        <span class="product-category">کیف</span>
+
+                        <h3>کیف دستی کلاسیک</h3>
+
+                        <div class="price">
+                            <span>۳,۲۰۰,۰۰۰ تومان</span>
+                        </div>
+
+                        <a href="product.html" class="btn outline-btn">
+                            مشاهده محصول
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- Product 3 -->
+                <article class="product-card"
+                    data-id="103"
+                    data-category="wallet">
+
+                    <a href="product.html" class="product-image">
+                        <img
+                            src="https://www.hobobags.com/cdn/shop/files/MAY_CORE_SLGS_NTRL_019_1.jpg?v=1753370885&width=800"
+                            alt="جاکارتی چرمی قهوه‌ای"
+                        >
+                    </a>
+
+                    <div class="product-info">
+                        <span class="product-category">جاکارتی</span>
+
+                        <h3>جاکارتی مینیمال</h3>
+
+                        <div class="price">
+                            <span>۷۸۰,۰۰۰ تومان</span>
+                        </div>
+
+                        <a href="product.html" class="btn outline-btn">
+                            مشاهده محصول
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- Product 4 -->
+                <article class="product-card"
+                    data-id="104"
+                    data-category="belt">
+
+                    <a href="product.html" class="product-image">
+                        <img
+                            src="https://cdn.shopify.com/s/files/1/0967/0760/8916/files/hf_20260203_141519_63fb5294-a4cc-4881-b42b-58b5abef03ea.jpg?v=1770128392"
+                            alt="کمربند چرمی قهوه‌ای"
+                        >
+
+                        <span class="discount-badge">تخفیف</span>
+                    </a>
+
+                    <div class="product-info">
+                        <span class="product-category">کمربند</span>
+
+                        <h3>کمربند کلاسیک</h3>
+
+                        <div class="price">
+                            <span>۱,۳۵۰,۰۰۰ تومان</span>
+                            <del class="old-price">۱,۶۰۰,۰۰۰</del>
+                        </div>
+
+                        <a href="product.html" class="btn outline-btn">
+                            مشاهده محصول
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- Product 5 -->
+                <article class="product-card"
+                    data-id="105"
+                    data-category="belt">
+
+                    <a href="product.html" class="product-image">
+                        <img
+                            src="https://www.valamaiexporters.com/assets/images/leather.png"
+                            alt="محصول چرمی مناسب کمربند"
+                        >
+                    </a>
+
+                    <div class="product-info">
+                        <span class="product-category">کمربند</span>
+
+                        <h3>کمربند مینیمال</h3>
+
+                        <div class="price">
+                            <span>۱,۱۵۰,۰۰۰ تومان</span>
+                        </div>
+
+                        <a href="product.html" class="btn outline-btn">
+                            مشاهده محصول
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- Product 6 -->
+                <article class="product-card"
+                    data-id="106"
+                    data-category="wallet">
+
+                    <a href="product.html" class="product-image">
+                        <img
+                            src="https://assets.poly9.ai/marketing/v2/industries/leather-goods/feature-3.jpg"
+                            alt="محصول چرمی کوچک"
+                        >
+                    </a>
+
+                    <div class="product-info">
+                        <span class="product-category">جاکارتی</span>
+
+                        <h3>کیف پول جیبی</h3>
+
+                        <div class="price">
+                            <span>۹۵۰,۰۰۰ تومان</span>
+                        </div>
+
+                        <a href="product.html" class="btn outline-btn">
+                            مشاهده محصول
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- Product 7 -->
+                <article class="product-card"
+                    data-id="107"
+                    data-category="accessory">
+
+                    <a href="product.html" class="product-image">
+                        <img
+                            src="https://albazo.ru/image/catalog/3eb16065-7af0-4e51-8898-a5b996335a77.png"
+                            alt="اکسسوری چرمی"
+                        >
+                    </a>
+
+                    <div class="product-info">
+                        <span class="product-category">اکسسوری</span>
+
+                        <h3>جاکلیدی چرمی</h3>
+
+                        <div class="price">
+                            <span>۳۵۰,۰۰۰ تومان</span>
+                        </div>
+
+                        <a href="product.html" class="btn outline-btn">
+                            مشاهده محصول
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- Product 8 -->
+                <article class="product-card"
+                    data-id="108"
+                    data-category="accessory">
+
+                    <a href="product.html" class="product-image">
+                        <img
+                            src="https://www.valamaiexporters.com/assets/images/leather.png"
+                            alt="اکسسوری چرمی دست‌ساز"
+                        >
+                    </a>
+
+                    <div class="product-info">
+                        <span class="product-category">اکسسوری</span>
+
+                        <h3>دستبند چرمی</h3>
+
+                        <div class="price">
+                            <span>۴۵۰,۰۰۰ تومان</span>
+                        </div>
+
+                        <a href="product.html" class="btn outline-btn">
+                            مشاهده محصول
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <h2>Espanta</h2>
+                <p>
+                    سادگی، اصالت و هنر در محصولات چرمی.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>دسترسی سریع</h3>
+                <a href="index.html">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="index.html#about">درباره ما</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>ارتباط با ما</h3>
+                <p>تهران، ایران</p>
+                <p>راه ارتباطی: اطلاعات تماس فروشگاه</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>تمامی حقوق برای Espanta محفوظ است.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
