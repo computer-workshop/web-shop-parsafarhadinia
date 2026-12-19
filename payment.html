@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تکمیل سفارش | Espanta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-content">
+            <a href="index.html" class="logo">ESPANTA</a>
+
+            <nav class="main-nav">
+                <a href="index.html">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="#">درباره ما</a>
+                <a href="#">تماس با ما</a>
+            </nav>
+
+            <a href="cart.html" class="header-cart">سبد خرید</a>
+        </div>
+    </header>
+
+    <main class="payment-page">
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <a href="index.html">خانه</a>
+            <span>/</span>
+            <a href="cart.html">سبد خرید</a>
+            <span>/</span>
+            <span>تکمیل سفارش</span>
+        </div>
+
+        <div class="payment-heading">
+            <span class="section-label">FINAL STEP</span>
+            <h1>تکمیل سفارش</h1>
+            <p>اطلاعات خود را وارد کنید تا سفارش شما آماده شود.</p>
+        </div>
+
+        <div class="payment-layout">
+
+            <!-- Checkout Form -->
+            <section class="checkout-form">
+
+                <!-- Customer Information -->
+                <div class="form-section">
+                    <div class="form-section-heading">
+                        <span class="form-number">01</span>
+                        <div>
+                            <h2>اطلاعات شخصی</h2>
+                            <p>مشخصات فردی خود را وارد کنید.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="firstname">نام</label>
+                            <input type="text" id="firstname"
+                                placeholder="نام خود را وارد کنید">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastname">نام خانوادگی</label>
+                            <input type="text" id="lastname"
+                                placeholder="نام خانوادگی خود را وارد کنید">
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="phone">شماره موبایل</label>
+                            <input type="tel" id="phone"
+                                placeholder="مثلاً 09123456789">
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Address Information -->
+                <div class="form-section">
+                    <div class="form-section-heading">
+                        <span class="form-number">02</span>
+                        <div>
+                            <h2>اطلاعات ارسال</h2>
+                            <p>آدرس دریافت سفارش را مشخص کنید.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="province">استان</label>
+                            <input type="text" id="province"
+                                placeholder="استان">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="city">شهر</label>
+                            <input type="text" id="city"
+                                placeholder="شهر">
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="address">آدرس کامل</label>
+                            <textarea id="address" rows="3"
+                                placeholder="خیابان، کوچه، پلاک و واحد"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="postal-code">کد پستی</label>
+                            <input type="text" id="postal-code"
+                                placeholder="کد پستی ۱۰ رقمی">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description">توضیحات (اختیاری)</label>
+                            <input type="text" id="description"
+                                placeholder="توضیحات بیشتر">
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Shipping Method -->
+                <div class="form-section">
+                    <div class="form-section-heading">
+                        <span class="form-number">03</span>
+                        <div>
+                            <h2>روش ارسال</h2>
+                            <p>روش دریافت سفارش خود را انتخاب کنید.</p>
+                        </div>
+                    </div>
+
+                    <div class="choice-card selected">
+                        <div class="choice-info">
+                            <span class="choice-radio"></span>
+                            <div>
+                                <h3>ارسال با پست پیشتاز</h3>
+                                <p>تحویل سفارش طی ۳ تا ۵ روز کاری</p>
+                            </div>
+                        </div>
+                        <span class="choice-price">محاسبه در مرحله بعد</span>
+                    </div>
+
+                </div>
+
+                <!-- Payment Method -->
+                <div class="form-section">
+                    <div class="form-section-heading">
+                        <span class="form-number">04</span>
+                        <div>
+                            <h2>روش پرداخت</h2>
+                            <p>روش پرداخت هزینه سفارش را انتخاب کنید.</p>
+                        </div>
+                    </div>
+
+                    <div class="choice-card selected">
+                        <div class="choice-info">
+                            <span class="choice-radio"></span>
+                            <div>
+                                <h3>پرداخت آنلاین</h3>
+                                <p>پرداخت امن از طریق درگاه بانکی</p>
+                            </div>
+                        </div>
+                        <span class="payment-icon">↗</span>
+                    </div>
+
+                    <div class="choice-card">
+                        <div class="choice-info">
+                            <span class="choice-radio"></span>
+                            <div>
+                                <h3>پرداخت در محل</h3>
+                                <p>پرداخت هزینه هنگام تحویل سفارش</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Order Summary -->
+            <aside class="payment-summary">
+
+                <h2>خلاصه سفارش</h2>
+
+                <div class="summary-product">
+                    <img src="images/product-1.jpg" alt="کیف دوشی چرم">
+                    <div class="summary-product-info">
+                        <h3>کیف دوشی چرم</h3>
+                        <span>رنگ قهوه‌ای | تعداد: ۱</span>
+                        <strong>۴,۸۵۰,۰۰۰ تومان</strong>
+                    </div>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-row">
+                    <span>جمع محصولات</span>
+                    <span>۴,۸۵۰,۰۰۰ تومان</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>هزینه ارسال</span>
+                    <span>محاسبه بعدی</span>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-total">
+                    <span>مبلغ قابل پرداخت</span>
+                    <strong>۴,۸۵۰,۰۰۰ تومان</strong>
+                </div>
+
+                <button type="button" class="payment-submit">
+                    پرداخت و ثبت سفارش
+                    <span>←</span>
+                </button>
+
+                <a href="cart.html" class="back-to-cart">
+                    بازگشت به سبد خرید
+                </a>
+
+                <div class="payment-security">
+                    <span>◇</span>
+                    <p>اطلاعات شما نزد اسپانتا محفوظ خواهد ماند.</p>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div>
+                <a href="index.html" class="logo footer-logo">ESPANTA</a>
+                <p>زیبایی در سادگی، ماندگاری در اصالت.</p>
+            </div>
+
+            <p class="copyright">
+                © تمامی حقوق برای اسپانتا محفوظ است.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

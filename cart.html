@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سبد خرید | Espanta</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header: کپی از products.html -->
+
+    <main class="cart-page">
+
+        <div class="breadcrumb">
+            <a href="index.html">خانه</a>
+            <span>/</span>
+            <span>سبد خرید</span>
+        </div>
+
+        <div class="cart-heading">
+            <div>
+                <span>ESPANTA SHOPPING</span>
+                <h1>سبد خرید شما</h1>
+                <p>محصولات انتخاب‌شده برای خرید</p>
+            </div>
+
+            <a href="products.html" class="continue-shopping">
+                ادامه خرید ←
+            </a>
+        </div>
+
+        <div class="cart-layout">
+
+            <!-- فهرست محصولات -->
+            <section class="cart-items-section">
+
+                <div class="cart-items-header">
+                    <h2>محصولات سبد خرید</h2>
+                    <span id="cart-count">۰ محصول</span>
+                </div>
+
+                <div id="cart-items">
+
+                    <!-- محصولات با JavaScript اینجا نمایش داده می‌شوند -->
+
+                </div>
+
+                <div id="empty-cart" class="empty-cart" hidden>
+                    <div class="empty-cart-icon">♧</div>
+                    <h3>سبد خرید شما خالی است</h3>
+                    <p>هنوز محصولی به سبد خرید اضافه نکرده‌اید.</p>
+
+                    <a href="products.html">
+                        مشاهده محصولات
+                    </a>
+                </div>
+
+            </section>
+
+            <!-- خلاصه سفارش -->
+            <aside class="cart-summary">
+
+                <h2>خلاصه سفارش</h2>
+
+                <div class="summary-row">
+                    <span>تعداد محصولات</span>
+                    <span id="summary-count">۰</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>جمع محصولات</span>
+                    <span id="subtotal">۰ تومان</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>هزینه ارسال</span>
+                    <span>در مرحله بعد محاسبه می‌شود</span>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-total">
+                    <span>مبلغ کل</span>
+                    <strong id="total-price">۰ تومان</strong>
+                </div>
+
+                <button id="checkout-button" class="checkout-button">
+                    ادامه و ثبت سفارش
+                </button>
+
+                <p class="checkout-note">
+                    هزینه نهایی ارسال در مرحله پرداخت مشخص می‌شود.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- Footer: کپی از products.html -->
+
+
+</body>
+</html>
