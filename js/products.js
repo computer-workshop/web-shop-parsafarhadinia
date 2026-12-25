@@ -1,4 +1,5 @@
 
+// تابع نمایش تعداد کالاهای داخل سبد خرید
 function updateCartCount() {
 
     let cart = getCart();
@@ -21,12 +22,12 @@ function updateCartCount() {
 let buttons = document.querySelectorAll(".add-to-cart");
 
 
-// برای هر دکمه یک رویداد کلیک تعریف می کنیم
+// بررسی تک تک دکمه ها
 for (let i = 0; i < buttons.length; i++) {
 
     buttons[i].addEventListener("click", function() {
 
-        // پیدا کردن کارت محصول
+        // پیدا کردن کارت محصولی که دکمه داخل آن قرار دارد
         let card = this.closest(".product-card");
 
         // خواندن اطلاعات محصول از HTML
@@ -35,16 +36,18 @@ for (let i = 0; i < buttons.length; i++) {
         let price = Number(card.dataset.price);
         let image = card.querySelector("img").src;
 
-        // گرفتن سبد خرید فعلی
+        // دریافت سبد خرید فعلی
         let cart = getCart();
 
-        // بررسی اینکه محصول قبلاً در سبد وجود دارد یا نه
+        // فرض می کنیم محصول هنوز در سبد نیست
         let productExists = false;
 
+        // جست وجوی محصول در سبد خرید
         for (let j = 0; j < cart.length; j++) {
 
             if (cart[j].id === id) {
 
+                // اگر محصول وجود داشت، تعدادش را یکی زیاد می کنیم
                 cart[j].quantity = cart[j].quantity + 1;
 
                 productExists = true;
@@ -53,7 +56,7 @@ for (let i = 0; i < buttons.length; i++) {
             }
         }
 
-        // اگر محصول در سبد نبود، آن را اضافه می کنیم
+        // اگر محصول وجود نداشت، آن را به سبد اضافه می کنیم
         if (productExists === false) {
 
             let product = {
@@ -70,7 +73,7 @@ for (let i = 0; i < buttons.length; i++) {
         // ذخیره سبد خرید
         saveCart(cart);
 
-        // به روزرسانی تعداد محصولات در هدر
+        // به روزرسانی عدد کنار آیکون سبد خرید
         updateCartCount();
 
         alert("محصول به سبد خرید اضافه شد!");
@@ -80,5 +83,5 @@ for (let i = 0; i < buttons.length; i++) {
 }
 
 
-// نمایش تعداد محصولات هنگام باز شدن صفحه
+// نمایش تعداد کالاها هنگام باز شدن صفحه
 updateCartCount();
