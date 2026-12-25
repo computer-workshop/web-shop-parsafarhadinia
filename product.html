@@ -32,8 +32,9 @@
     <section class="product-details">
 
         <div class="product-gallery">
-            <div class="main-image">
-                <img src="./images/photo_2026-12-19_22-51-09.jpg"
+            <div class="main-image" >
+                <img id="detail-image"
+                src="./images/photo_2026-12-19_22-51-09.jpg"
                      alt="کیف دوشی چرم اسپنتا">
             </div>
 
@@ -46,11 +47,11 @@
 
         <div class="product-info">
 
-            <span class="product-category">مجموعه کیف‌های چرمی</span>
+            <span class="product-category" id="detail-category">مجموعه کیف‌های چرمی</span>
 
-            <h1>کیف دوشی چرم</h1>
+            <h1 id="detail-name">کیف دوشی چرم</h1>
 
-            <p class="product-code">کد محصول: ESP-001</p>
+            <p class="product-code" id="detail-code">کد محصول: ESP-001</p>
 
             <div class="product-rating">
                 ★★★★★
@@ -58,14 +59,14 @@
             </div>
 
             <div class="product-price">
-                <span>۴,۸۵۰,۰۰۰ تومان</span>
+                <span id="detail-price">۴,۸۵۰,۰۰۰ تومان</span>
             </div>
 
             <div class="product-divider"></div>
 
             <h3>توضیحات محصول</h3>
 
-            <p class="product-description">
+            <p class="product-description" id="detail-description">
                 کیف دوشی چرمی اسپنتا، ترکیبی از طراحی مینیمال،
                 زیبایی و کاربردپذیری است. این محصول با استفاده از
                 چرم باکیفیت و طراحی ساده، انتخابی مناسب برای
@@ -78,8 +79,8 @@
             </div>
 
             <div class="purchase-actions">
-                <button type="button" class="add-to-cart" disabled>
-                    افزودن به سبد خرید
+                <button type="button" class="add-to-cart" id="product-add-to-cart">
+                 افزودن به سبد خرید
                 </button>
             </div>
 
@@ -201,5 +202,6 @@
 
     </footer>
     <script src="js/storage.js"></script>
+    <script src="js/product.js"></script>
 </body>
 </html>
