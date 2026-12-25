@@ -25,8 +25,16 @@
         <div class="container header-content">
 
             <a href="index.html" class="logo">Espanta</a>
+            <button
+            type="button"
+            id="menu-toggle"
+            class="menu-toggle"
+            aria-label="باز و بسته کردن منو"
+        >
+            ☰
+        </button>
 
-            <nav class="navigation">
+            <nav class="navigation" id="main-nav">
                 <a href="index.html">خانه</a>
                 <a href="products.html">محصولات</a>
                 <a href="index.html#about">درباره ما</a>
@@ -120,9 +128,12 @@
             <div class="product-grid catalog-grid">
 
                 <!-- Product 1 -->
+                <!-- Product 1 -->
                 <article class="product-card"
                     data-id="101"
-                    data-category="bag">
+                    data-category="bag"
+                    data-name="کیف دوشی چرم"
+                    data-price="2450000">
 
                     <a href="product.html" class="product-image">
                         <img
@@ -143,9 +154,9 @@
                             <del class="old-price">۲,۹۰۰,۰۰۰</del>
                         </div>
 
-                        <a href="product.html" class="btn outline-btn">
-                            مشاهده محصول
-                        </a>
+                            <button type="button" class="btn add-to-cart">
+                            افزودن به سبد خرید
+                        </button>
                     </div>
 
                 </article>
@@ -154,7 +165,9 @@
                 <!-- Product 2 -->
                 <article class="product-card"
                     data-id="102"
-                    data-category="bag">
+                    data-category="bag"
+                    data-name="کیف دستی کلاسیک"
+                    data-price="3200000">
 
                     <a href="product.html" class="product-image">
                         <img
@@ -172,9 +185,9 @@
                             <span>۳,۲۰۰,۰۰۰ تومان</span>
                         </div>
 
-                        <a href="product.html" class="btn outline-btn">
-                            مشاهده محصول
-                        </a>
+                        <button type="button" class="btn add-to-cart">
+                            افزودن به سبد خرید
+                        </button>
                     </div>
 
                 </article>
@@ -183,7 +196,9 @@
                 <!-- Product 3 -->
                 <article class="product-card"
                     data-id="103"
-                    data-category="wallet">
+                    data-category="bag"
+                    data-name="جاکارتی مینیمال"
+                    data-price="780000">
 
                     <a href="product.html" class="product-image">
                         <img
@@ -201,9 +216,9 @@
                             <span>۷۸۰,۰۰۰ تومان</span>
                         </div>
 
-                        <a href="product.html" class="btn outline-btn">
-                            مشاهده محصول
-                        </a>
+                        <button type="button" class="btn add-to-cart">
+                            افزودن به سبد خرید
+                        </button>
                     </div>
 
                 </article>
@@ -212,7 +227,9 @@
                 <!-- Product 4 -->
                 <article class="product-card"
                     data-id="104"
-                    data-category="belt">
+                    data-category="bag"
+                    data-name="کمربند کلاسیک"
+                    data-price="1350000">
 
                     <a href="product.html" class="product-image">
                         <img
@@ -233,9 +250,9 @@
                             <del class="old-price">۱,۶۰۰,۰۰۰</del>
                         </div>
 
-                        <a href="product.html" class="btn outline-btn">
-                            مشاهده محصول
-                        </a>
+                        <button type="button" class="btn add-to-cart">
+                            افزودن به سبد خرید
+                        </button>
                     </div>
 
                 </article>
@@ -244,7 +261,9 @@
                 <!-- Product 5 -->
                 <article class="product-card"
                     data-id="105"
-                    data-category="belt">
+                    data-category="bag"
+                    data-name="کمربند مینیمال"
+                    data-price="1150000">
 
                     <a href="product.html" class="product-image">
                         <img
@@ -262,9 +281,9 @@
                             <span>۱,۱۵۰,۰۰۰ تومان</span>
                         </div>
 
-                        <a href="product.html" class="btn outline-btn">
-                            مشاهده محصول
-                        </a>
+                        <button type="button" class="btn add-to-cart">
+                            افزودن به سبد خرید
+                        </button>
                     </div>
 
                 </article>
@@ -273,7 +292,9 @@
                 <!-- Product 6 -->
                 <article class="product-card"
                     data-id="106"
-                    data-category="wallet">
+                    data-category="bag"
+                    data-name="کیف پول جیبی"
+                    data-price="950000">
 
                     <a href="product.html" class="product-image">
                         <img
@@ -283,7 +304,7 @@
                     </a>
 
                     <div class="product-info">
-                        <span class="product-category">جاکارتی</span>
+                        <span class="product-category">کیف</span>
 
                         <h3>کیف پول جیبی</h3>
 
@@ -291,9 +312,9 @@
                             <span>۹۵۰,۰۰۰ تومان</span>
                         </div>
 
-                        <a href="product.html" class="btn outline-btn">
-                            مشاهده محصول
-                        </a>
+                        <button type="button" class="btn add-to-cart">
+                            افزودن به سبد خرید
+                        </button>
                     </div>
 
                 </article>
@@ -302,7 +323,9 @@
                 <!-- Product 7 -->
                 <article class="product-card"
                     data-id="107"
-                    data-category="accessory">
+                    data-category="bag"
+                    data-name="جاکلیدی چرمی"
+                    data-price="350000">
 
                     <a href="product.html" class="product-image">
                         <img
@@ -320,9 +343,9 @@
                             <span>۳۵۰,۰۰۰ تومان</span>
                         </div>
 
-                        <a href="product.html" class="btn outline-btn">
-                            مشاهده محصول
-                        </a>
+                        <button type="button" class="btn add-to-cart">
+                            افزودن به سبد خرید
+                        </button>
                     </div>
 
                 </article>
@@ -331,7 +354,9 @@
                 <!-- Product 8 -->
                 <article class="product-card"
                     data-id="108"
-                    data-category="accessory">
+                    data-category="bag"
+                    data-name="دستبند چرمی"
+                    data-price="450000">
 
                     <a href="product.html" class="product-image">
                         <img
@@ -349,9 +374,9 @@
                             <span>۴۵۰,۰۰۰ تومان</span>
                         </div>
 
-                        <a href="product.html" class="btn outline-btn">
-                            مشاهده محصول
-                        </a>
+                        <button type="button" class="btn add-to-cart">
+                            افزودن به سبد خرید
+                        </button>
                     </div>
 
                 </article>
@@ -395,6 +420,9 @@
         </div>
 
     </footer>
-
+<script src="js/menu.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/products.js"></script>
+</body>
 </body>
 </html>

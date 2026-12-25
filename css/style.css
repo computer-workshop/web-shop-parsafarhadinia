@@ -1004,14 +1004,14 @@ img {
 .add-to-cart {
     width: 100%;
     padding: 16px;
-    background-color: #38251E;
+    background-color: #03450f;
     color: white;
     border: none;
     border-radius: 7px;
     font-family: inherit;
     font-size: 15px;
-    cursor: not-allowed;
-    opacity: 0.7;
+    cursor: pointer;
+    opacity: 1;
 }
 
 .purchase-note {
@@ -2449,4 +2449,32 @@ img {
     font-size: 14px;
     line-height: 2;
     margin-bottom: 25px;
+}
+/* دکمه منو در حالت عادی مخفی است */
+.menu-toggle {
+    display: none;
+}
+
+/* منوی همبرگری در موبایل */
+@media (max-width: 650px) {
+
+    .menu-toggle {
+        display: block;
+        font-size: 24px;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    #main-nav {
+        display: none;
+    }
+
+    #main-nav.menu-open {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
 }
